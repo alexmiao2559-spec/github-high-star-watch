@@ -37,7 +37,8 @@ function readSnapshot(file) {
 }
 const tierRank = tier => ({"10k-49,999": 1, "50k-99,999": 2, "100k+": 3}[tier] ?? 0);
 const csvEscape = value => {
-  const s = value == null ? "" : String(value);
+  const text = value == null ? "" : String(value);
+  const s = typeof value === "string" && /^(?:[\t\r\n]|\s*[=+@-])/.test(text) ? `'${text}` : text;
   return /[",\r\n]/.test(s) ? `"${s.replaceAll('"', '""')}"` : s;
 };
 
