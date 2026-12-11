@@ -1,0 +1,8 @@
+[
+  {"node_id":"demo-1","full_name":"sample-lab/paper-garden","html_url":"https://example.org/paper-garden","stargazers_count":50100,"forks_count":828,"language":"Python"},
+  {"node_id":"demo-2","full_name":"sample-lab/little-clock","html_url":"https://example.org/little-clock","stargazers_count":15601,"forks_count":121,"language":"TypeScript"},
+  {"node_id":"demo-3","full_name":"sample-lab/rain-meter","html_url":"https://example.org/rain-meter","stargazers_count":9999,"forks_count":94,"language":"Rust"},
+  {"node_id":"demo-4","full_name":"sample-lab/walk-map","html_url":"https://example.org/walk-map","stargazers_count":10022,"forks_count":150,"language":"Go"},
+  {"node_id":"demo-5","full_name":"sample-lab/small-book","html_url":"https://example.org/small-book","stargazers_count":10015,"forks_count":100,"fork":true},
+  {"node_id":"demo-6","full_name":"sample-lab/small-note","html_url":"https://example.org/small-note","stargazers_count":10017,"forks_count":100,"private":true}
+]
